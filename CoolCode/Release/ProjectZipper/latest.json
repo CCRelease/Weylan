@@ -1,0 +1,21 @@
+{
+  "app": "ProjectZipper",
+  "version": "1.2.2",
+  "publishedAtUtc": "2026-12-01T18:32:08.0000000Z",
+  "packages": [
+    {
+      "platform": "win-x64",
+      "kind": "installer",
+      "path": "versions/1.2.2/ProjectZipper-1.2.2-win-x64-setup.exe",
+      "size": 37524288,
+      "sha256": "2dbe63ca32f71219ba2aeed61632f3d0640dd0c951a4dd284db80f1fb959eeca"
+    },
+    {
+      "platform": "win-x64",
+      "kind": "portable",
+      "path": "versions/1.2.2/ProjectZipper-1.2.2-win-x64-portable.zip",
+      "size": 51702996,
+      "sha256": "84536bae086690bf1908d5d5138654db527d3e9d02285f974c019862987474c1"
+    }
+  ]
+}
