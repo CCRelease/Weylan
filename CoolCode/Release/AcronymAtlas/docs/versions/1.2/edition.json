@@ -1,0 +1,30 @@
+{
+  "version": "1.2",
+  "sourceCommit": "160bcdd4537b239eb3276fa2fa63a05f0c83694a",
+  "languages": [
+    "es",
+    "en",
+    "ca",
+    "fr",
+    "de",
+    "it",
+    "pt"
+  ],
+  "fingerprint": "b490da2bfe67cfd0c6c601743fdee16558f034e40357ee9121b7ecd010992f52",
+  "sha256": {
+    "Manual-ca.md": "faa81492c1a4ff7cdf6d5384ae9989ccf8361e68d45d8dd4c6aed826341d06d1",
+    "Manual-ca.pdf": "ed64037e52c9b076618ff1f570daf60689a524264ece11ec147d9b3272e7ddcd",
+    "Manual-de.md": "b7484f6d40d5b3a187eb48570f0387b57494e7b4eedb71c3dddd2ee599af3aa4",
+    "Manual-de.pdf": "2398dd6a5e08109b8779a79f676a00d1a83295632e758a9101e027659548fa5b",
+    "Manual-en.md": "73662809e47bc212ef6c9322e9f31c8bc098951f9dc085697ba4daf92bcce55b",
+    "Manual-en.pdf": "077c28812e6a492f0e4082659ad21dd003f618c63a918b56168cdb136fbb17c8",
+    "Manual-es.md": "fbb7b4feeb6cedcc6bd4778522e1d8ba8167c9f8b70be8ac24412c8986bf2015",
+    "Manual-es.pdf": "d6da993ca0a9b19d76a4ac74fb6595776a14bea2d824d01fcdfa6525670d0de5",
+    "Manual-fr.md": "2daffe9c7fa4df0796312acb195b6faa3c07ab0f002d64927e8f56740bd9d2dc",
+    "Manual-fr.pdf": "3aa54b3ae7f4587722cb0196924a28f932227888d7f3e1f10867d3e3925decc2",
+    "Manual-it.md": "070ee19615b71905025bb9ea5ce01ebf27ed7b6cc605aaa772e8e09605abb5ac",
+    "Manual-it.pdf": "5b27fbe2e0a4c360268aaec79031c15239191588e15e437b8242389b9613d604",
+    "Manual-pt.md": "c6755eeda33e5c1f3a48ef116134c15ba471fb2dfac58f9d16bcf23860c918a0",
+    "Manual-pt.pdf": "bcfa2d935c2852fe4858df4377bd1629effb8d126f75069484356b92f460d513"
+  }
+}

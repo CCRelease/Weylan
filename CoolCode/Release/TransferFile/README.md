@@ -13,6 +13,8 @@ TransferFile envía y recibe archivos entre equipos Windows y Linux. Permite pre
 
 [Leer el manual en CoolCode](https://coolcode.ai/productos/largefilecopy/manual) · [Original en español (Markdown)](docs/Manual-es.md) · [PDF](docs/Manual-es.pdf)
 
+[Ediciones del manual por idioma](docs/versions/) · [Archivo de la edición 1.1 en español](docs/archive/1.1.json)
+
 ## Versión actual: 2.2.4 · 23 de noviembre de 2026
 
 TransferFile permite enviar y recibir archivos entre equipos Windows y Linux, por conexión directa o mediante el servicio de conexión de CoolCode. Los paquetes son autónomos: no requieren instalar .NET.

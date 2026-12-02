@@ -24,6 +24,8 @@ _Herramienta de limpieza de ProjectZipper 1.2.2 para Windows x64._
 
 [Leer el manual en CoolCode](https://coolcode.ai/productos/projectzipper/manual) · [Original en español (Markdown)](docs/Manual-es.md) · [PDF](docs/Manual-es.pdf)
 
+[Ediciones del manual por idioma](docs/versions/) · [Archivo de la edición 1.1 en español](docs/archive/1.1.json)
+
 ## Descargar ProjectZipper 1.2.2
 
 Publicado el 1 de diciembre de 2026.

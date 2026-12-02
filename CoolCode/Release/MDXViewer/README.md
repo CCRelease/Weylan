@@ -17,6 +17,8 @@ MDX Viewer permite leer y editar documentos Markdown y MDX en una misma ventana.
 
 [Leer el manual en CoolCode](https://coolcode.ai/productos/mdxviewer/manual) · [Original en español (Markdown)](docs/Manual-es.md) · [PDF](docs/Manual-es.pdf)
 
+[Ediciones del manual por idioma](docs/versions/) · [Archivo de la edición 1.1 en español](docs/archive/1.1.json)
+
 ## Versiones y descargas
 
 Versiones actuales: **Windows 1.19.0** — 4 de noviembre de 2026 · **Linux 1.3.0** — 4 de noviembre de 2026. Paquetes autónomos con .NET 10 incluido.

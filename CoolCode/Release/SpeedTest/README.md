@@ -17,6 +17,8 @@ SpeedTest mide el rendimiento local de la memoria RAM y de los discos para compa
 
 [Leer el manual en CoolCode](https://coolcode.ai/productos/product-b93e2eb79f914c6fb53fb5cf44b50278/manual) · [Original en español (Markdown)](docs/Manual-es.md) · [PDF](docs/Manual-es.pdf)
 
+[Ediciones del manual por idioma](docs/versions/) · [Archivo de la edición 1.1 en español](docs/archive/1.1.json)
+
 ## Versión actual: 1.2.0 · 23 de septiembre de 2026
 
 Pruebas locales de RAM y discos con historial, gráficas e índice global para Windows x64. Interfaz en EN, ES, CA, FR, DE, IT y PT. Los paquetes son autónomos: no requieren instalar .NET.
