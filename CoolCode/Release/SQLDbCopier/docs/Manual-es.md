@@ -1,6 +1,9 @@
-# Manual de SQL DB Copy
+---
+language: es
+role: source
+---
 
-Revisión 1.1 · 2 de diciembre de 2026
+# Manual de SQL DB Copy
 
 [Volver a la ficha de SQL DB Copy](https://coolcode.ai/productos/sqldbcopy?culture=es)
 

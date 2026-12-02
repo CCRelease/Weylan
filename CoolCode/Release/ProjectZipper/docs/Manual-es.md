@@ -1,6 +1,9 @@
-# Manual de Project Zipper
+---
+language: es
+role: source
+---
 
-Revisión 1.1 · 2 de diciembre de 2026
+# Manual de Project Zipper
 
 [Volver a la ficha de Project Zipper](https://coolcode.ai/productos/projectzipper?culture=es)
 

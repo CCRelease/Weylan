@@ -1,6 +1,9 @@
-# Manual de Large File Copy
+---
+language: es
+role: source
+---
 
-Revisión 1.1 · 2 de diciembre de 2026
+# Manual de Large File Copy
 
 [Volver a la ficha de Large File Copy](https://coolcode.ai/productos/largefilecopy?culture=es)
 

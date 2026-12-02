@@ -1,6 +1,9 @@
-# Manual de MultiModelAI
+---
+language: es
+role: source
+---
 
-Revisión 1.1 · 2 de diciembre de 2026
+# Manual de MultiModelAI
 
 [Volver a la ficha de MultiModelAI](https://coolcode.ai/productos/mma?culture=es)
 

@@ -1,10 +1,13 @@
+---
+language: es
+role: source
+---
+
 # Manual de MDX Viewer
 
 Windows 1.19.0 · Linux 1.3.0
 
 MDXViewer permite leer y editar documentos Markdown y MDX, organizar carpetas de documentación y exportar el resultado. Trabaja con archivos locales; no requiere una cuenta. La interfaz está disponible en EN, ES, CA, FR, DE, IT y PT. Selecciona el idioma en la barra principal para cambiarlo inmediatamente.
-
-Revisión 1.1 · 2 de diciembre de 2026
 
 [Volver a la ficha de MDX Viewer](https://coolcode.ai/productos/mdxviewer?culture=es) · [Quick start in English](Quick-start-en.md)
 

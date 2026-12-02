@@ -1,6 +1,9 @@
-# Manual de Codex Switch
+---
+language: es
+role: source
+---
 
-Revisión 1.1 · 2 de diciembre de 2026
+# Manual de Codex Switch
 
 [Volver a la ficha de Codex Switch](https://coolcode.ai/productos/product-1cf5b2943e6f4af2af41900eeb1bfa42?culture=es)
 

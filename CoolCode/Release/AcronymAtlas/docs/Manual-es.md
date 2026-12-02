@@ -1,6 +1,9 @@
-# Manual de Acronym Atlas
+---
+language: es
+role: source
+---
 
-Revisión 1.1 · 2 de diciembre de 2026
+# Manual de Acronym Atlas
 
 [Volver a la ficha de Acronym Atlas](https://coolcode.ai/productos/acronym-atlas?culture=es)
 

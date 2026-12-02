@@ -1,6 +1,9 @@
-# Manual de Repo Saver
+---
+language: es
+role: source
+---
 
-Revisión 1.1 · 2 de diciembre de 2026
+# Manual de Repo Saver
 
 [Volver a la ficha de Repo Saver](https://coolcode.ai/productos/reposaver?culture=es)
 

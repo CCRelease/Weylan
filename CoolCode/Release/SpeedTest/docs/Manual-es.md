@@ -1,6 +1,9 @@
-# Manual de Speed Test
+---
+language: es
+role: source
+---
 
-Revisión 1.1 · 2 de diciembre de 2026
+# Manual de Speed Test
 
 [Volver a la ficha de Speed Test](https://coolcode.ai/productos/product-b93e2eb79f914c6fb53fb5cf44b50278?culture=es)
 

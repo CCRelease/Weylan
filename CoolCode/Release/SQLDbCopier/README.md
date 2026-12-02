@@ -11,7 +11,7 @@ SQLDbCopier permite revisar y copiar contenido entre bases de datos SQL Server. 
 
 *Captura de Windows 1.1.0: conexiones de origen y destino en modo básico.*
 
-[Leer el manual en CoolCode](https://coolcode.ai/productos/sqldbcopy/manual) · [Markdown](docs/Manual-es.md) · [PDF](docs/Manual-es.pdf)
+[Leer el manual en CoolCode](https://coolcode.ai/productos/sqldbcopy/manual) · [Original en español (Markdown)](docs/Manual-es.md) · [PDF](docs/Manual-es.pdf)
 
 ## Versión actual: 1.1.0 · 24 de septiembre de 2026
 
