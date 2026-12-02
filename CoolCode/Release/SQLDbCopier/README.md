@@ -11,6 +11,8 @@ SQLDbCopier permite revisar y copiar contenido entre bases de datos SQL Server. 
 
 *Captura de Windows 1.1.0: conexiones de origen y destino en modo básico.*
 
+[Manual de usuario en español](docs/Manual-es.md)
+
 ## Versión actual: 1.1.0 · 24 de septiembre de 2026
 
 Analiza y copia contenido entre bases de datos SQL Server con opciones de conexión y seguimiento del proceso.

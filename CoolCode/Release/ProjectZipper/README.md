@@ -22,6 +22,8 @@ En una operación aparte, **Limpiar bin/obj** detectó cuatro carpetas de compil
 
 _Herramienta de limpieza de ProjectZipper 1.2.2 para Windows x64._
 
+[Manual de usuario en español](docs/Manual-es.md)
+
 ## Descargar ProjectZipper 1.2.2
 
 Publicado el 1 de diciembre de 2026.

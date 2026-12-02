@@ -8,19 +8,21 @@ CodexSwitch reúne tus cuentas de Codex en una ventana para consultar sus cuotas
 - **Siete idiomas:** EN, ES, CA, FR, DE, IT y PT con cambio inmediato.
 - **Windows y Linux:** instalador y edición portable para cada plataforma.
 
-<img src="screenshots/codexswitch-1.3.0-windows-cards.png" alt="CodexSwitch 1.3.0 para Windows mostrando tarjetas de cuentas sintéticas y sus cuotas" width="60%">
+<img src="screenshots/codexswitch-1.3.1-windows-cards.png" alt="CodexSwitch 1.3.1 para Windows mostrando tarjetas de cuentas sintéticas y sus cuotas" width="60%">
 
-*Windows 1.3.0, tarjetas con datos sintéticos de prueba.*
+*Windows 1.3.1, tarjetas con datos sintéticos de prueba.*
 
-<img src="screenshots/codexswitch-1.3.0-windows-table.png" alt="CodexSwitch 1.3.0 para Windows mostrando la vista Tabla con la ventana ampliada automáticamente" width="60%">
+<img src="screenshots/codexswitch-1.3.1-windows-table.png" alt="CodexSwitch 1.3.1 para Windows mostrando la vista Tabla con la ventana ampliada automáticamente" width="60%">
 
-*Windows 1.3.0, tabla con ajuste automático de ventana.*
+*Windows 1.3.1, tabla con ajuste automático de ventana.*
 
 <img src="screenshots/codexswitch-1.3.0-linux-cards.png" alt="CodexSwitch 1.3.0 para Linux mostrando cuentas sintéticas, cuotas y acciones" width="60%">
 
 *Linux 1.3.0, interfaz real renderizada durante la prueba en Ubuntu 24.04/X11 con datos sintéticos.*
 
-Las capturas de 1.3.0 siguen representando la interfaz de 1.3.1; esta versión corrige únicamente el proceso de compilación y empaquetado.
+La captura de Linux 1.3.0 sigue representando la interfaz de Linux 1.3.1.
+
+[Manual de usuario en español](docs/Manual-es.md)
 
 ## Versión actual: 1.3.1 · 23 de octubre de 2026
 

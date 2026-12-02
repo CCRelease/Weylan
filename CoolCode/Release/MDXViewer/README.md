@@ -15,6 +15,8 @@ MDX Viewer permite leer y editar documentos Markdown y MDX en una misma ventana.
 
 *Captura real de Linux 1.3.0 con documentos de prueba: vista previa a la izquierda y código a la derecha.*
 
+[Manual de usuario en español](docs/Manual-es.md)
+
 ## Versiones y descargas
 
 Versiones actuales: **Windows 1.19.0** — 4 de noviembre de 2026 · **Linux 1.3.0** — 4 de noviembre de 2026. Paquetes autónomos con .NET 10 incluido.
