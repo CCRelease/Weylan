@@ -1,4 +1,4 @@
-"""Publish immutable product editions. GitHub holds repository access; CoolCode runs MMA and MDX."""
+"""Publisher 1.3: publish and validate the seven Markdown editions of each manual."""
 import argparse
 import hashlib
 import io
@@ -14,7 +14,7 @@ from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[2]
 LANGUAGES = ("es", "en", "ca", "fr", "de", "it", "pt")
-EXPECTED = {f"Manual-{lang}.{ext}" for lang in LANGUAGES for ext in ("md", "pdf")}
+EXPECTED = {f"Manual-{lang}.md" for lang in LANGUAGES}
 
 def git(*args):
     return subprocess.check_output(["git", "-c", f"safe.directory={ROOT.as_posix()}", "-C", str(ROOT), *args]).decode().strip()
@@ -58,9 +58,7 @@ def validate(files, version, commit):
     if set(files)!=EXPECTED: raise ValueError("Incomplete edition")
     for lang in LANGUAGES:
         md=files[f"Manual-{lang}.md"].decode()
-        pdf=files[f"Manual-{lang}.pdf"]
         if not (f"language: {lang}\n" in md[:300] and f"manual_version: {version}\n" in md[:300] and commit in md[:300] and "\n# " in md): raise ValueError(f"Invalid Markdown ({lang})")
-        if not (pdf.startswith(b"%PDF-") and b"%%EOF" in pdf[-100:] and len(pdf)>1500): raise ValueError(f"Invalid PDF ({lang})")
 
 def run(cache, probe):
     commit = git("rev-parse","HEAD")
@@ -78,7 +76,7 @@ def run(cache, probe):
             files={name:(path/name).read_bytes() for name in EXPECTED}
         else:
             files=remote_files(product.name,version,commit)
-        files={name:(data.replace(b"\r\n",b"\n") if name.endswith(".md") else data) for name,data in files.items()}
+        files={name:(data.replace(b"\r\n",b"\n") ) for name,data in files.items()}
         validate(files,version,commit)
         if probe:
             print(f"{product.name}: validated the seven editions in CoolCode")
@@ -90,8 +88,7 @@ def run(cache, probe):
                    sha256={k:hashlib.sha256(v).hexdigest() for k,v in sorted(files.items())})
         (dest/"edition.json").write_text(json.dumps(entry,indent=2)+"\n")
         manifest.write_text(json.dumps(entry,indent=2)+"\n")
-        (docs/"Manual-es.pdf").write_bytes(files["Manual-es.pdf"])
-        print(f"{product.name}: v{version}, seven Markdown files and PDFs")
+        print(f"{product.name}: v{version}, seven Markdown files")
     if probe: raise ValueError("Unknown product")
 
 if __name__=="__main__":

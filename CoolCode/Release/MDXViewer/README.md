@@ -15,7 +15,7 @@ MDX Viewer permite leer y editar documentos Markdown y MDX en una misma ventana.
 
 *Captura real de Linux 1.3.0 con documentos de prueba: vista previa a la izquierda y código a la derecha.*
 
-[Leer el manual en CoolCode](https://coolcode.ai/productos/mdxviewer/manual) · [Original en español (Markdown)](docs/Manual-es.md) · [PDF](docs/Manual-es.pdf)
+[Leer el manual en CoolCode](https://coolcode.ai/blog/manual-mdxviewer) · [Original en español (Markdown)](docs/Manual-es.md)
 
 [Ediciones del manual por idioma](docs/versions/) · [Archivo de la edición 1.1 en español](docs/archive/1.1.json)
 

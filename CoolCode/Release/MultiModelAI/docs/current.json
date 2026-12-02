@@ -13,18 +13,11 @@
   "fingerprint": "29af0ec243e95ca7e6adaedd769ab103fe87f8bb2da5adcfe1ed526b451798ff",
   "sha256": {
     "Manual-ca.md": "1353c3972a3006ffbe528740843de3db3140b6be79fb71cd1b71f8cb41de7ed5",
-    "Manual-ca.pdf": "8a43b6c14d3bfbe5c69af157ae054aed591ffbaffde567f3ac92aca6d204275c",
     "Manual-de.md": "c364cf46a3ee67ad4ddbdb48639c40b6ad3530d20796e6e8953ad7690837b824",
-    "Manual-de.pdf": "80127f23c82f4f762d5b75ea5d1253c3dcf28eb733c115d8b017d6944e27e557",
     "Manual-en.md": "5cd619a93f5c6ec1754437382bafc37196eba413bf50a30cddfefa69d0147568",
-    "Manual-en.pdf": "19839e23bc2d3a8d0943a785845c86b53777001ed8fba82c5610fc2326d98732",
     "Manual-es.md": "bb3e90d2d8c6ee3ac26f2dfe4b0bf90984be8af8c548accddbe02a43d921cfac",
-    "Manual-es.pdf": "e6bee21b12bf33b4ff3801cb360e243fd0be58aa8d411c707f7b579fb4d66d13",
     "Manual-fr.md": "b05a9d48d3454da22d3b13d224721a77e9a1aee0ad913585f007c5469aa48af9",
-    "Manual-fr.pdf": "ddcc3abdaa0b0369c800d09860032b8788ccc8cb5f8dcd75c13db3cee3da39bf",
     "Manual-it.md": "9b659427893766bf2226eeb3cf9b3a50e959b96c1287db014d7a4feccbf078ba",
-    "Manual-it.pdf": "9c6f7294f06306d07d88ba1abfde9e5e273cb3618545ffaabfd3dd3120009ded",
-    "Manual-pt.md": "2a9e2ec4e37ef50eb64fe86e2633a8e6b2e0ad7d581ab17fc6fd9b56b901df63",
-    "Manual-pt.pdf": "7ee2f801c30bb97fa245a28f104976f881195b3a056cade84c245aafec46f889"
+    "Manual-pt.md": "2a9e2ec4e37ef50eb64fe86e2633a8e6b2e0ad7d581ab17fc6fd9b56b901df63"
   }
 }

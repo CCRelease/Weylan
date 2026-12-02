@@ -22,7 +22,7 @@ En una operación aparte, **Limpiar bin/obj** detectó cuatro carpetas de compil
 
 _Herramienta de limpieza de ProjectZipper 1.2.2 para Windows x64._
 
-[Leer el manual en CoolCode](https://coolcode.ai/productos/projectzipper/manual) · [Original en español (Markdown)](docs/Manual-es.md) · [PDF](docs/Manual-es.pdf)
+[Leer el manual en CoolCode](https://coolcode.ai/blog/manual-projectzipper) · [Original en español (Markdown)](docs/Manual-es.md)
 
 [Ediciones del manual por idioma](docs/versions/) · [Archivo de la edición 1.1 en español](docs/archive/1.1.json)
 

@@ -15,7 +15,7 @@ SpeedTest mide el rendimiento local de la memoria RAM y de los discos para compa
 
 *Historial y comparación de mediciones en Windows 1.2.0.*
 
-[Leer el manual en CoolCode](https://coolcode.ai/productos/product-b93e2eb79f914c6fb53fb5cf44b50278/manual) · [Original en español (Markdown)](docs/Manual-es.md) · [PDF](docs/Manual-es.pdf)
+[Leer el manual en CoolCode](https://coolcode.ai/blog/manual-speedtest) · [Original en español (Markdown)](docs/Manual-es.md)
 
 [Ediciones del manual por idioma](docs/versions/) · [Archivo de la edición 1.1 en español](docs/archive/1.1.json)
 

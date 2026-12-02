@@ -22,7 +22,7 @@ CodexSwitch reúne tus cuentas de Codex en una ventana para consultar sus cuotas
 
 La captura de Linux 1.3.0 sigue representando la interfaz de Linux 1.3.1.
 
-[Leer el manual en CoolCode](https://coolcode.ai/productos/product-1cf5b2943e6f4af2af41900eeb1bfa42/manual) · [Original en español (Markdown)](docs/Manual-es.md) · [PDF](docs/Manual-es.pdf)
+[Leer el manual en CoolCode](https://coolcode.ai/blog/manual-codexswitch) · [Original en español (Markdown)](docs/Manual-es.md)
 
 [Ediciones del manual por idioma](docs/versions/) · [Archivo de la edición 1.1 en español](docs/archive/1.1.json)
 

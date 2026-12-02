@@ -11,7 +11,7 @@ TransferFile envía y recibe archivos entre equipos Windows y Linux. Permite pre
 
 *TransferFile 2.2.4 en Linux. La pestaña Enviar muestra dónde elegir el destinatario y los archivos.*
 
-[Leer el manual en CoolCode](https://coolcode.ai/productos/largefilecopy/manual) · [Original en español (Markdown)](docs/Manual-es.md) · [PDF](docs/Manual-es.pdf)
+[Leer el manual en CoolCode](https://coolcode.ai/blog/manual-transferfile) · [Original en español (Markdown)](docs/Manual-es.md)
 
 [Ediciones del manual por idioma](docs/versions/) · [Archivo de la edición 1.1 en español](docs/archive/1.1.json)
 
