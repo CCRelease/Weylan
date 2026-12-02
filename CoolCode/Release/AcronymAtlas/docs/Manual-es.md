@@ -1,6 +1,6 @@
 # Manual de Acronym Atlas
 
-Revisión 1.0 · 2 de diciembre de 2026
+Revisión 1.1 · 2 de diciembre de 2026
 
 [Volver a la ficha de Acronym Atlas](https://coolcode.ai/productos/acronym-atlas?culture=es)
 

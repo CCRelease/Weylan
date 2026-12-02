@@ -1,5 +1,7 @@
 # MDXViewer quick start
 
+Documentation revision 1.1 · 2 December 2026
+
 Windows 1.19.0 · Linux 1.3.0
 
 MDXViewer reads and edits local Markdown and supported MDX documents. No account is required. The interface supports English, Spanish, Catalan, French, German, Italian and Portuguese. The complete Spanish manual is in Manual-es.md alongside this guide.

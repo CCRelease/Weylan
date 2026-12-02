@@ -1,6 +1,6 @@
 # Manual de DAL Factory
 
-Revisión 1.0 · 2 de diciembre de 2026
+Revisión 1.1 · 2 de diciembre de 2026
 
 [Volver a la ficha de DAL Factory](https://coolcode.ai/productos/genex-dal-factory?culture=es)
 

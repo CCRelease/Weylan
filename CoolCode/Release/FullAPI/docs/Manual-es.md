@@ -1,6 +1,6 @@
 # Manual de Full API
 
-Revisión 1.0 · 2 de diciembre de 2026
+Revisión 1.1 · 2 de diciembre de 2026
 
 [Volver a la ficha de Full API](https://coolcode.ai/productos/fullapi?culture=es)
 

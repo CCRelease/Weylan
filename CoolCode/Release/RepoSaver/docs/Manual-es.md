@@ -1,6 +1,6 @@
 # Manual de Repo Saver
 
-Revisión 1.0 · 2 de diciembre de 2026
+Revisión 1.1 · 2 de diciembre de 2026
 
 [Volver a la ficha de Repo Saver](https://coolcode.ai/productos/reposaver?culture=es)
 

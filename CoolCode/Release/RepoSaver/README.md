@@ -1,3 +1,3 @@
 # Repo Saver
 
-[Manual de usuario en español](docs/Manual-es.md) · [Ficha de CoolCode](https://coolcode.ai/productos/reposaver?culture=es)
+[Leer el manual en CoolCode](https://coolcode.ai/productos/reposaver/manual) · [Markdown](docs/Manual-es.md) · [PDF](docs/Manual-es.pdf) · [Ficha de CoolCode](https://coolcode.ai/productos/reposaver?culture=es)

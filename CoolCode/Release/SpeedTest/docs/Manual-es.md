@@ -1,6 +1,6 @@
 # Manual de Speed Test
 
-Revisión 1.0 · 2 de diciembre de 2026
+Revisión 1.1 · 2 de diciembre de 2026
 
 [Volver a la ficha de Speed Test](https://coolcode.ai/productos/product-b93e2eb79f914c6fb53fb5cf44b50278?culture=es)
 
