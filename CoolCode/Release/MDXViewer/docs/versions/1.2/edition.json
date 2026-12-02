@@ -12,19 +12,19 @@
   ],
   "fingerprint": "4a49daff64f37afad74c96dbd20237185d37d96367a2fb6016fc7fe8495098b4",
   "sha256": {
-    "Manual-ca.md": "89fd5dc966cf608a27ffa8959bcb810c119c751089eb6e8bd11803c6819f0cc7",
+    "Manual-ca.md": "6930c7d3dc919c1a5c454d5998a5f0c6ae2c712912185093d6784daad2f54b8d",
     "Manual-ca.pdf": "01023738b2c348b69c5e7b3838eaad333d6295d43a9e5c9e55cd9ec4003fa56b",
-    "Manual-de.md": "b72c5dad0ec51eb05eb235f5b2ecd6ef9fc3e628f72533537da823fc82af8143",
+    "Manual-de.md": "17fbff608b2a5383d1412de9eec576ca3f72e63e9ece73afbe4ac0feccaf6ff0",
     "Manual-de.pdf": "3518e60bc8786d94fb278f18eac227a14f2aa23bcabe23a7f1934c33965b690e",
-    "Manual-en.md": "dcd5eb8f20a73f0961e464914a4624bd40aa82e62c085924e54aa0d16d608ceb",
+    "Manual-en.md": "93be3dffea62de8694286424a30a846b17b102972c719045f2855a97d74d0c99",
     "Manual-en.pdf": "b8c2860b629c6db6ac65dfe8b44b949a62ea4f0946903056b995eacaaa35c81a",
-    "Manual-es.md": "859cd7e72e8950b8341f7f638596c5aa58fa5f5c5464b21604d7d5001ca955ef",
+    "Manual-es.md": "351236b187c0a89f487672496147deb5fa05c98d9f5bcceba957263bc933cec4",
     "Manual-es.pdf": "eb6e2b21e2ab6ca5afb6ac97df96adc93834b55dae3e0cb0c2ce4125e2ab6319",
-    "Manual-fr.md": "b90ab687013fcc98fb53daac1f8519bacfdc093af5bb32d1c3825892ae293446",
+    "Manual-fr.md": "45960ea6e3e74fd13d8d6fffd05dc732b50219c3cddea9815acfe460d566ccc6",
     "Manual-fr.pdf": "0094272a8d4e178709d80f6ccd435945364d2eb9e9448a839fed1704183d9326",
-    "Manual-it.md": "4f5e2e8b28fff5a628c0a94e48653c8526e34c056585c542590ee06d68f32b2f",
+    "Manual-it.md": "3f34a4bc4282128ddffc35ce22c886daae2d3b3c19a4d57c8c7c7a4dcf5dd441",
     "Manual-it.pdf": "1dbd61df0ca0e2cab0bccdcb3bf855a89cb2df113fa8b8113aa2361e075faebc",
-    "Manual-pt.md": "543ab066f1255c2005242b334549450e1ca5e9d9a07453ed1a628f081be7fb8d",
+    "Manual-pt.md": "d373b05335f9e9af2394e15173139a03ef74d8dd8371bf3b8b0f3db490cbc671",
     "Manual-pt.pdf": "789273ad21ddcf2fe1e47f1afcd676e947a208fa12b4a1f3fd3c5f9763e0ba39"
   }
 }

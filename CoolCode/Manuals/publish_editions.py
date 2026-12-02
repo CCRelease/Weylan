@@ -78,6 +78,7 @@ def run(cache, probe):
             files={name:(path/name).read_bytes() for name in EXPECTED}
         else:
             files=remote_files(product.name,version,commit)
+        files={name:(data.replace(b"\r\n",b"\n") if name.endswith(".md") else data) for name,data in files.items()}
         validate(files,version,commit)
         if probe:
             print(f"{product.name}: validated the seven editions in CoolCode")
