@@ -1,12 +1,25 @@
 # ProjectZipper
 
-Crea en un clic un ZIP de tu proyecto de Visual Studio listo para compartir o guardar como copia. ProjectZipper conserva el código, la solución y sus recursos. Omite las carpetas de compilación `bin` y `obj`, y te deja elegir si incluyes la carpeta local `packages` de NuGet.
+Crea un ZIP de tu solución de Visual Studio para compartir el código o guardar una copia. ProjectZipper excluye las carpetas de compilación y permite elegir si quieres incluir los paquetes NuGet. También puedes revisar qué subcarpetas ocupan espacio y enviarlas a la Papelera de reciclaje.
 
-También puedes usar **Limpiar bin/obj** para liberar espacio en disco. Revisa las carpetas encontradas, selecciona las que quieras eliminar y conserva el proyecto en su sitio.
+En **Configurar limpieza…** puedes elegir carpetas estándar, añadir nombres personalizados y guardar tus preferencias. Si una selección afecta al historial local de Git, ProjectZipper pide una confirmación adicional.
 
-<img src="screenshots/ProjectZipper-1.2.2-win-x64.png" alt="ProjectZipper tras comprimir la solución de prueba Tienda" width="60%">
+<img src="screenshots/ProjectZipper-1.4.0-limpieza.png" alt="Configuración de limpieza con carpetas estándar, nombres personalizados y Papelera de reciclaje" width="60%">
 
-_ProjectZipper 1.2.2 para Windows x64._
+_ProjectZipper 1.4.0 para Windows x64. Configuración de limpieza._
+
+## Descargar ProjectZipper 1.4.0
+
+Publicado el 5 de diciembre de 2026. Ambos paquetes incluyen el runtime para Windows x64.
+
+| Edición | Tamaño | Descarga |
+| --- | ---: | --- |
+| Instalador | 35,80 MiB | [Descargar instalador](https://github.com/CCRelease/Weylan/raw/refs/heads/main/CoolCode/Release/ProjectZipper/versions/1.4.0/ProjectZipper-1.4.0-win-x64-setup.exe) |
+| Portable | 49,33 MiB | [Descargar ZIP portable](https://github.com/CCRelease/Weylan/raw/refs/heads/main/CoolCode/Release/ProjectZipper/versions/1.4.0/ProjectZipper-1.4.0-win-x64-portable.zip) |
+
+El instalador coloca `ProjectZipper.exe` en `%LOCALAPPDATA%\Programs\CoolCode\ProjectZipper` por defecto. Añade el submenú de carpetas del Explorador y accesos en el escritorio y en Inicio. Para usar la edición portable, extrae el ZIP completo en la carpeta que elijas y abre `ProjectZipper.exe`.
+
+Consulta las [instrucciones de instalación, desinstalación y cambios de 1.4.0](versions/1.4.0/INSTALL.md) y los [hashes SHA-256](versions/1.4.0/SHA256SUMS.txt). La versión 1.4.0 consulta Weylan desde **Configuración de la aplicación**.
 
 ## Una solución de muestra
 
@@ -26,17 +39,8 @@ _Herramienta de limpieza de ProjectZipper 1.2.2 para Windows x64._
 
 [Ediciones del manual por idioma](docs/versions/) · [Archivo de la edición 1.1 en español](docs/archive/1.1.json)
 
-## Descargar ProjectZipper 1.2.2
+## Historial
 
-Publicado el 1 de diciembre de 2026.
-
-| Windows x64 | Tamaño | Descarga |
-|---|---:|---|
-| Instalador | 35,79 MiB | [Descargar instalador](https://github.com/CCRelease/Weylan/raw/refs/heads/main/CoolCode/Release/ProjectZipper/versions/1.2.2/ProjectZipper-1.2.2-win-x64-setup.exe) |
-| Portable | 49,31 MiB | [Descargar portable](https://github.com/CCRelease/Weylan/raw/refs/heads/main/CoolCode/Release/ProjectZipper/versions/1.2.2/ProjectZipper-1.2.2-win-x64-portable.zip) |
-
-El instalador crea accesos en el menú Inicio y en el escritorio con las opciones predeterminadas. Para usar la edición portable, extrae el ZIP y ejecuta `ProjectZipper.exe`.
-
-[Primeros pasos, desinstalación y cambios](versions/1.2.2/INSTALL.md) · [SHA-256 de los paquetes](versions/1.2.2/SHA256SUMS.txt)
-
-Las publicaciones anteriores se conservan en el [historial](../ZipSolutionTool/).
+- [1.4.0](versions/1.4.0/INSTALL.md) · Menú del Explorador automático, limpieza con Papelera y protección del historial Git.
+- [1.2.2](versions/1.2.2/INSTALL.md) · Unificación del nombre ProjectZipper.
+- [Publicaciones anteriores de ZipSolutionTool](../ZipSolutionTool/).
