@@ -1,0 +1,2 @@
+37c8cabdd36c151feb6f801c74386782b14d561ea8e16b6a99a9ea55fa0be2a0  ProjectZipper-1.4.0-win-x64-portable.zip
+80616bf4e7510e8d8bdfce560bd20e80694c67edbd1a44c6cdeda93a3c71b728  ProjectZipper-1.4.0-win-x64-setup.exe
