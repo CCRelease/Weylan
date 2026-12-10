@@ -1,0 +1,21 @@
+{
+  "app": "TodoList",
+  "version": "1.15.0",
+  "publishedAtUtc": "2026-12-10T19:32:39Z",
+  "packages": [
+    {
+      "platform": "win-x64",
+      "kind": "installer",
+      "path": "versions/1.15.0/TodoList-1.15.0-win-x64-setup.exe",
+      "size": 60133280,
+      "sha256": "077e4688207d1b56ba70663fb4f9e6984f3a2b6042ec8744ae194766acf84747"
+    },
+    {
+      "platform": "win-x64",
+      "kind": "portable",
+      "path": "versions/1.15.0/TodoList-1.15.0-win-x64-portable.zip",
+      "size": 52588227,
+      "sha256": "f6df3ce558035253acab52a8aa661d8b0815389b24aa5954075010ca80d3836d"
+    }
+  ]
+}
